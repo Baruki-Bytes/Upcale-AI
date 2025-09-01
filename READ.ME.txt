@@ -1,0 +1,53 @@
+* Atenção *
+
+Esse é um código que achei na internet, ele é fruto de varias biblioteca e não fui eu que fiz, além disso pesquisei o código na internet e pretendo fazer melhorias, como uma interface propria e de uso melhorado. 
+Mas por enquanto é apenas para salvar o conteudo que sera de alta ajuda para mim e a minha logica de programação. Vlw e espero ver no futuro, logo Abaixo as instruções de como usar.
+
+Requisições para baixar:
+
+# 0. Estar em qualquer versão 3.10 do python.
+
+# 1. Instalar NumPy compatível (CRÍTICO!)
+py -3.10 -m pip install "numpy==1.24.4"
+
+# 2. Instalar PyTorch para CPU
+py -3.10 -m pip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/cpu
+
+# 3. Instalar dependências básicas
+py -3.10 -m pip install pillow opencv-python
+
+# 4. Instalar bibliotecas de super-resolução
+py -3.10 -m pip install basicsr==1.4.2
+py -3.10 -m pip install realesrgan==0.3.0
+
+# 5. Verificar instalação
+py -3.10 -c "import realesrgan; import torch; print('✅ Instalação concluída!')"
+
+Para iniciar o upcale, é necessário colocar o nome da img(arquivo .png) como "image.png" e rodar o codigo com o Py main.py, com isso ira rodar o upcale, e o resultado sera criar um novo arquivo output.jpg que por meio de IA foi aumentado em 4x.
+
+Créditos aos criadores originais:
+
+_______________________________________________________
+
+Real-ESRGAN:
+Repositório: https://github.com/xinntao/Real-ESRGAN
+
+Paper: https://arxiv.org/abs/2107.10833
+
+Autores: Xintao Wang, Liangbin Xie, Chao Dong, Ying Shan
+
+_______________________________________________________
+
+BasicSR:
+Repositório: https://github.com/XPixelGroup/BasicSR
+
+Autores: XPixel Group
+
+_______________________________________________________
+
+PyTorch:
+Site: https://pytorch.org
+
+Repositório: https://github.com/pytorch/pytorch
+
+_______________________________________________________
